@@ -1,6 +1,6 @@
 #!/bin/bash
 
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 data_dirname=data
 logs_dirname=logs

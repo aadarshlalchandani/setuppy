@@ -1,12 +1,12 @@
-<a href="https://www.buymeacoffee.com/aadarshlalchandani"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=aadarshlalchandani&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.producthunt.com/posts/aasetpy?embed=true&utm_source=badge-featured&utm_medium=badge&utm_souce=badge-aasetpy" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=851410&theme=light&t=1738843824699" alt="aasetpy - Python&#0032;Project&#0032;Kickstarter&#0032;Template | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+<a href="https://www.buymeacoffee.com/aadarshlalchandani"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=aadarshlalchandani&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.producthunt.com/posts/setuppy?embed=true&utm_source=badge-featured&utm_medium=badge&utm_souce=badge-setuppy" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=851410&theme=light&t=1738843824699" alt="setuppy - Python&#0032;Project&#0032;Kickstarter&#0032;Template | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
 
-# `aasetpy`
+# `setuppy`
 
-![aasetpy release (latest by date)](https://img.shields.io/github/v/release/aadarshlalchandani/aasetpy?style=flat-square&color=blue&label=Release)
-![aasetpy downloads](https://img.shields.io/github/downloads/aadarshlalchandani/aasetpy/total?color=success&label=Downloads)
+![setuppy release (latest by date)](https://img.shields.io/github/v/release/aadarshlalchandani/setuppy?style=flat-square&color=blue&label=Release)
+![setuppy downloads](https://img.shields.io/github/downloads/aadarshlalchandani/setuppy/total?color=success&label=Downloads)
 ![License](https://img.shields.io/badge/License-GNU%20GPL%203.0-orange.svg)
 
-## `aasetpy` will create:
+## `setuppy` will create:
 
 - Virtual Environment (`env/`)
 - `.env` file to store environment variables
@@ -61,15 +61,15 @@
   - `local_cache` module decorator similar to that of `redis` module
   - update the `.env` file as per Caching variables
 - Lastly, it removes nested `__pycache__` directories from the project.
-- [This script](https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68#file-setup-sh) is run into your project directory upon running `aasetpy`
-- You can take a look  the files to be created [here](https://github.com/aadarshlalchandani/aasetpy/tree/main/aasetpy-template-files)
+- [This script](https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68#file-setup-sh) is run into your project directory upon running `setuppy`
+- You can take a look  the files to be created [here](https://github.com/aadarshlalchandani/setuppy/tree/main/setuppy-template-files)
 
 ## Single command setup in Ubuntu
 
 > This setup requires to be run with `sudo` as it makes changes to the `/etc/bash.bashrc` file.
 
 ```bash
-wget https://github.com/aadarshlalchandani/aasetpy/releases/download/v0.1.3/aasetpy.deb  >/dev/null 2>&1 && sudo apt install ./aasetpy.deb && rm aasetpy.deb
+wget https://github.com/aadarshlalchandani/setuppy/releases/download/v0.1.3/setuppy.deb  >/dev/null 2>&1 && sudo apt install ./setuppy.deb && rm setuppy.deb
 ```
 
 <details>
@@ -89,8 +89,8 @@ sudo nano /etc/bash.bashrc
 ### Add these lines to the end of file
 
 ```bash
-## credits: aadarshlalchandani/aasetpy
-alias aasetpy='rm -rf ~/.wget-hsts && wget -q -O - https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68/raw | bash -s --'
+## credits: aadarshlalchandani/setuppy
+alias setuppy='rm -rf ~/.wget-hsts && wget -q -O - https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68/raw | bash -s --'
 alias aaresetpy='rm -rf ~/.wget-hsts && wget -q -O - https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68/raw | bash -s -- reset'
 ```
 
@@ -105,15 +105,15 @@ Your commands are now ready to be used!
 #### Setup (install/re-install dependencies) your Python Project
 
 ```bash
-aasetpy
+setuppy
 ```
 
 #### Project Template with FastAPI
 
 ```bash
-aasetpy api
-aasetpy caching
-aasetpy api caching
+setuppy api
+setuppy caching
+setuppy api caching
 ```
 
 #### Reset your Python Project
@@ -127,18 +127,18 @@ aaresetpy api caching
 OR
 
 ```bash
-aasetpy reset
-aasetpy reset api
-aasetpy reset api caching
+setuppy reset
+setuppy reset api
+setuppy reset api caching
 ```
 
 > `caching` flag, during initial setup (in presence of `reset` flag), will only work in presence of `api` flag for obvious reasons.  
-> You can call `aasetpy caching` without `api` once you have `rest_api` module in `src/`
+> You can call `setuppy caching` without `api` once you have `rest_api` module in `src/`
 
-# Remove `aasetpy` from ubuntu
+# Remove `setuppy` from ubuntu
 
 ```bash
-sudo apt remove aasetpy -y
+sudo apt remove setuppy -y
 ```
 
 [Reference](https://askubuntu.com/a/986053)

@@ -1,5 +1,5 @@
 ## Modify 'src/rest_api' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 import uvicorn
 from fastapi import Depends, FastAPI, HTTPException, Request, status
@@ -12,7 +12,7 @@ from src.utils import (
 )
 from src.utils.environment_variables import env
 
-template_credits = "aadarshlalchandani/aasetpy"
+template_credits = "aadarshlalchandani/setuppy"
 
 API_HOST = env.API_HOST
 API_PORT = int(env.API_PORT)

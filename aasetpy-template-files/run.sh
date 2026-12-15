@@ -1,6 +1,6 @@
 #!/bin/bash
 
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 start_time=$(date +%s)
 

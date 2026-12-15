@@ -1,5 +1,5 @@
 ## Modify docker-compose.yml as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 services:
   your_project_name:

@@ -1,5 +1,5 @@
 ## Modify 'src/utils' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 import asyncio
 import base64

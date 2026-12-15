@@ -1,5 +1,5 @@
 ## Modify Dockerfile as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 FROM ubuntu:22.04
 FROM python:3.11-alpine

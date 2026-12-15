@@ -1,5 +1,5 @@
 <!-- Modify **`README.md`** as per your project -->
-<!-- credits: aadarshlalchandani/aasetpy -->
+<!-- credits: aadarshlalchandani/setuppy -->
 
 # your_project_name
 
@@ -65,4 +65,4 @@ sudo docker stop $(sudo docker ps -aq --filter name=DOCKER_IMAGE_NAME)
 
 ###
 
-This project has been set up using [aasetpy](https://github.com/aadarshlalchandani/aasetpy).
+This project has been set up using [setuppy](https://github.com/aadarshlalchandani/setuppy).

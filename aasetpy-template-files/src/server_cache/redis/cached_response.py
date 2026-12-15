@@ -1,5 +1,5 @@
 ## Modify 'src/server_cache' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 from src.server_cache import (
     DEFAULT_CACHE_EXPIRE_SECONDS,

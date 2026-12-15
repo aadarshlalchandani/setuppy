@@ -1,5 +1,5 @@
 ## Modify 'main.py' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 from src.utils import env, lru_cache
 from src.utils.annotations import monitor_usage

@@ -1,5 +1,5 @@
 ## Modify 'src/utils' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 from contextlib import redirect_stderr, redirect_stdout
 from threading import Lock

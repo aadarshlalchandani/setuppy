@@ -1,5 +1,5 @@
 ## Modify 'api.py' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 if __name__ == "__main__":
     from src.rest_api import API_HOST, API_PORT, uvicorn

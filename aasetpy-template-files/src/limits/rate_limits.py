@@ -1,5 +1,5 @@
 ## Modify 'src/limits' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 from src.limits import (
     FastAPI,

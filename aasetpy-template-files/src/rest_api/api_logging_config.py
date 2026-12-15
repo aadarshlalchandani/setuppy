@@ -1,5 +1,5 @@
 ## Modify 'src/rest_api' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 from uvicorn.config import LOGGING_CONFIG
 

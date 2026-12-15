@@ -1,5 +1,5 @@
 ## Modify 'src/rest_api' as per your project
-## credits: aadarshlalchandani/aasetpy
+## credits: aadarshlalchandani/setuppy
 
 from src.limits.rate_limits import (
     add_rate_limits,
