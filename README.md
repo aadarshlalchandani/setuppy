@@ -91,7 +91,7 @@ sudo nano /etc/bash.bashrc
 ```bash
 ## credits: aadarshlalchandani/setuppy
 alias setuppy='rm -rf ~/.wget-hsts && wget -q -O - https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68/raw | bash -s --'
-alias aaresetpy='rm -rf ~/.wget-hsts && wget -q -O - https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68/raw | bash -s -- reset'
+alias resetuppy='rm -rf ~/.wget-hsts && wget -q -O - https://gist.github.com/aadarshlalchandani/b737e77a480a70a4755267dd81f82a68/raw | bash -s -- reset'
 ```
 
 ### Reopen the terminal
@@ -119,9 +119,9 @@ setuppy api caching
 #### Reset your Python Project
 
 ```bash
-aaresetpy
-aaresetpy api
-aaresetpy api caching
+resetuppy
+resetuppy api
+resetuppy api caching
 ```
 
 OR
